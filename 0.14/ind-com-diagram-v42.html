@@ -150,7 +150,7 @@ html, body {
   color: #333;
   line-height: 1.45;
 }
-.band0-lead-text b { color: var(--navy); font-weight: 700; }
+.band0-lead-text b { color: #1f2430; font-weight: 700; }
 /* 좌우 2분할 */
 .band0-split {
   display: grid;
@@ -227,7 +227,7 @@ html, body {
   color: #333;
   line-height: 1.28;
 }
-.ec-row b { color: var(--navy); font-weight: 700; }
+.ec-row b { color: #1f2430; font-weight: 700; }
 
 /* 1.2 생애주기별 개인 */
 .life-list {
@@ -257,7 +257,7 @@ html, body {
   color: #333;
   line-height: 1.35;
 }
-.life-desc b { color: var(--navy); font-weight: 800; }
+.life-desc b { color: #1f2430; font-weight: 700; }
 
 /* ══════════════════════════════════════
    ② 개인의 변화 — band1
@@ -382,7 +382,7 @@ html, body {
   color: #333;
   line-height: 1.5;
 }
-.ep-text b { color: var(--navy); }
+.ep-text b { color: #1f2430; }
 .ep-list {
   display: grid;
   gap: 4px;
@@ -441,7 +441,7 @@ html, body {
   color: #333;
   line-height: 1.45;
 }
-.tc-text b { color: var(--navy); font-weight: 700; }
+.tc-text b { color: #1f2430; font-weight: 700; }
 /* 첫 문단은 2줄 높이로 고정해 카드마다 둘째 문단 시작점을 정렬.
    두 문단 사이 여백 한 줄은 margin-top으로 부여한다. */
 .tc-first {
@@ -792,7 +792,7 @@ html, body {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   align-items: stretch;
-  gap: 12px;
+  gap: 15px;
   padding: 1px 0 2px;
 }
 .community-card {
@@ -803,17 +803,17 @@ html, body {
   border-radius: 8px;
   background: #fff;
   display: grid;
-  grid-template-rows: 60px 68px 68px 68px 150px;
+  grid-template-rows: 64px 72px 72px 72px 154px;
 }
 .cc-head {
   color: #fff;
   background: var(--navy);
-  padding: 6px 9px 5px;
+  padding: 7px 10px 6px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  text-align: center;
+  text-align: left;
 }
 .cc-name { font-size: 16px; font-weight: 800; line-height: 1.15; }
 .cc-real { font-size: 14px; font-weight: 500; color: #e3e9f2; line-height: 1.25; margin-top: 3px; }
@@ -874,7 +874,7 @@ html, body {
   color: #30343a;
   margin-top: 2px;
 }
-.cc-gov-row b { color: var(--navy); font-weight: 800; }
+.cc-gov-row b { color: #1f2430; font-weight: 700; }
 .community-card:nth-child(1) .cc-head { background:#3d4f7a; }
 .community-card:nth-child(2) .cc-head { background:#374873; }
 .community-card:nth-child(3) .cc-head { background:#31416c; }
@@ -1002,7 +1002,7 @@ html, body {
           <div class="cc-head"><div class="cc-name">마을</div><div class="cc-real">정체성 훈련</div></div>
           <div class="cc-section"><div class="cc-label">불변</div><div class="cc-text">생존 최소 생활 인프라<br>— 의료·소방·치안 공급</div></div>
           <div class="cc-section"><div class="cc-label">변화</div><div class="cc-text">생존 공급지 → 정체성 훈련 공간</div></div>
-          <div class="cc-section"><div class="cc-label">갈등</div><div class="cc-text">인구 감소 → 인프라 공동화,<br>공공성 vs 채산성</div></div>
+          <div class="cc-section"><div class="cc-label">갈등</div><div class="cc-text">인구 감소 → 인프라 공동화,<br>공공성 vs 수익성</div></div>
           <div class="cc-gov"><div class="cc-gov-title">마을경영</div><div class="cc-gov-row"><b>운영 원칙</b><span>생활권 최소 인프라 보증, 공동화 대응</span></div><div class="cc-gov-row"><b>갈등 해결</b><span>기본 인프라의 공공 보충, 운영의 주민 참여와 공동책임</span></div></div>
         </article>
 
@@ -1018,7 +1018,7 @@ html, body {
           <div class="cc-head"><div class="cc-name">국가</div><div class="cc-real">정체성 기반</div></div>
           <div class="cc-section"><div class="cc-label">불변</div><div class="cc-text">국방·치안·화폐·법<br>— 주권·신뢰의 최종 보증자</div></div>
           <div class="cc-section"><div class="cc-label">변화</div><div class="cc-text">직접 공급자 → 도시 간 조정자, 조직 소속 보장 → 개인 단위 이동형 보장</div></div>
-          <div class="cc-section"><div class="cc-label">갈등</div><div class="cc-text">소속 전제 보장 vs 플랫폼 노동,<br>가짜뉴스發 신뢰 침식</div></div>
+          <div class="cc-section"><div class="cc-label">갈등</div><div class="cc-text">소속 전제 보장 vs 플랫폼 노동,<br>가짜뉴스로 인한 신뢰 침식</div></div>
           <div class="cc-gov"><div class="cc-gov-title">국가경영</div><div class="cc-gov-row"><b>운영 원칙</b><span>도시 간 조정, 개인의 신뢰·안전·기회 보장, 정보·AI 안전 책임</span></div><div class="cc-gov-row"><b>갈등 해결</b><span>소속 무관 개인 단위 이동형 사회보장, 개발·운영 주체의 정보·AI 안전 입증책임</span></div></div>
         </article>
 
