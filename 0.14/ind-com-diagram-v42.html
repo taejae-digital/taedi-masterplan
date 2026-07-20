@@ -162,7 +162,7 @@ html, body {
   border: 1.5px solid #c0c7d4;
   border-top: 3px solid #8a8f9c;
   border-radius: 5px;
-  padding: 8px 10px;
+  padding: 8px 10px 4px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -391,6 +391,9 @@ html, body {
   line-height: 1.45;
 }
 .tc-text b { color: var(--navy); font-weight: 700; }
+.tc-name + .tc-text {
+  margin-bottom: 2px;
+}
 
 /* ══════════════════════════════════════
    ③ 다양성의 경제(2.3) + 정치질서(2.4) — 좌우 배치
@@ -432,12 +435,29 @@ html, body {
   color: #555;
   margin-bottom: 2px;
 }
-.pol-table {
+.pol-list {
   flex: 1;
   min-height: 0;
-  display: grid;
-  grid-template-rows: repeat(6, 1fr);
-  gap: 2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  list-style: none;
+}
+.pol-item {
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: #333;
+  border-bottom: 1px solid #edf0f4;
+  padding-bottom: 2px;
+  position: relative;
+  padding-left: 10px;
+}
+.pol-item::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--navy);
+  font-weight: 800;
 }
 .pol-principle {
   flex-shrink: 0;
@@ -449,31 +469,18 @@ html, body {
   margin-top: 4px;
   padding-top: 4px;
 }
-.pol-row {
-  display: grid;
-  grid-template-columns: 32px 140px minmax(0, 1fr);
-  column-gap: 6px;
-  align-items: center;
-  border-bottom: 1px solid #edf0f4;
-  padding-bottom: 1px;
-}
 .pol-name {
   font-size: 12.5px;
   font-weight: 800;
   color: var(--navy);
-  line-height: 1.15;
 }
 .pol-subject {
-  font-size: 12px;
   font-weight: 700;
   color: #3f7278;
-  line-height: 1.15;
 }
 .pol-method {
-  font-size: 12px;
   font-weight: 500;
   color: #333;
-  line-height: 1.16;
 }
 
 /* ══════════════════════════════════════
@@ -746,7 +753,7 @@ html, body {
 .cc-section {
   min-height: 0;
   overflow: hidden;
-  padding: 5px 7px 4px;
+  padding: 5px 7px 2px;
   border-bottom: 1px solid #dce1e8;
 }
 .cc-label {
@@ -767,7 +774,7 @@ html, body {
   color: #a9544e;
 }
 .cc-text {
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
   color: #30343a;
@@ -798,7 +805,7 @@ html, body {
   font-size: 14px;
   line-height: 1.24;
   color: #30343a;
-  margin-top: 4px;
+  margin-top: 2px;
 }
 .cc-gov-row b { color: #3f7278; font-weight: 800; }
 .community-card:nth-child(1) .cc-head { background:#5b6572; }
@@ -962,19 +969,23 @@ html, body {
           <div class="band2-cards">
             <div class="tier-card t-leader">
               <div class="tc-name">리더</div>
-              <div class="tc-text">정체성 발견 → <b>자기 영역 창조</b> / 새 카테고리·시장 창출로 경제 지형 자체 변화</div>
+              <div class="tc-text">정체성 발견 → <b>자기 영역 창조</b></div>
+              <div class="tc-text">새 카테고리·시장 창출로 경제 지형 자체 변화</div>
             </div>
             <div class="tier-card t-pro">
               <div class="tc-name">프로</div>
-              <div class="tc-text">정체성을 전문성으로 발휘 / <b>대체 불가능한 전문 영역</b>에서 경쟁력·안정적 소득 확보</div>
+              <div class="tc-text">정체성을 전문성으로 발휘</div>
+              <div class="tc-text"><b>대체 불가능한 전문 영역</b>에서 경쟁력·안정적 소득 확보</div>
             </div>
             <div class="tier-card t-amateur">
               <div class="tc-name">아마추어</div>
-              <div class="tc-text">정체성 발견, 전문성·경제적 가치로 전환 중 / <b>취미·부업</b> 수준에서 기여 축적</div>
+              <div class="tc-text">정체성 발견, 전문성·경제적 가치로 전환 중</div>
+              <div class="tc-text"><b>취미·부업</b> 수준에서 기여 축적</div>
             </div>
             <div class="tier-card t-marginal">
               <div class="tc-name">소외계층</div>
-              <div class="tc-text">정체성 발견 기회 부족 또는 DX로 기존 경로 상실 / <b>새 경로 탐색 중</b>, 사회 보장 필요</div>
+              <div class="tc-text">정체성 발견 기회 부족 또는 DX로 기존 경로 상실</div>
+              <div class="tc-text"><b>새 경로 탐색 중</b>, 사회 보장 필요</div>
             </div>
           </div>
         </div>
@@ -987,14 +998,14 @@ html, body {
         </div>
         <div class="pol-body">
           <div class="pol-intro">가정~세계 6공동체의 결정주체·결정방식</div>
-          <div class="pol-table">
-            <div class="pol-row"><span class="pol-name">가정</span><span class="pol-subject">가정 구성원(부모·본인)</span><span class="pol-method">정체성 관찰·기록 기반 자율 판단</span></div>
-            <div class="pol-row"><span class="pol-name">이웃</span><span class="pol-subject">참여 커뮤니티 자율</span><span class="pol-method">자발적 참여·탈퇴(강제 배정 없음)</span></div>
-            <div class="pol-row"><span class="pol-name">마을</span><span class="pol-subject">마을 주민 + 최소 공공 보충</span><span class="pol-method">참여형 의사결정 + 공공 안전망</span></div>
-            <div class="pol-row"><span class="pol-name">도시</span><span class="pol-subject">도시 자율 거버니티</span><span class="pol-method">도시 단위 실험·경쟁의 자기조직화</span></div>
-            <div class="pol-row"><span class="pol-name">국가</span><span class="pol-subject">국가(조율자)</span><span class="pol-method">개발자 안전 입증 → 국가 검증·허가·사후 감시</span></div>
-            <div class="pol-row"><span class="pol-name">세계</span><span class="pol-subject">국가·도시·전문가·시민</span><span class="pol-method">개발·보유 주체 안전 입증 → 국제 공동 검증·감시</span></div>
-          </div>
+          <ul class="pol-list">
+            <li class="pol-item"><span class="pol-name">가정</span> — <span class="pol-subject">가정 구성원(부모·본인)</span>이 <span class="pol-method">정체성 관찰·기록 기반 자율 판단</span></li>
+            <li class="pol-item"><span class="pol-name">이웃</span> — <span class="pol-subject">참여 커뮤니티 자율</span>로 <span class="pol-method">자발적 참여·탈퇴(강제 배정 없음)</span></li>
+            <li class="pol-item"><span class="pol-name">마을</span> — <span class="pol-subject">마을 주민 + 최소 공공 보충</span>이 <span class="pol-method">참여형 의사결정 + 공공 안전망</span></li>
+            <li class="pol-item"><span class="pol-name">도시</span> — <span class="pol-subject">도시 자율 거버니티</span>가 <span class="pol-method">도시 단위 실험·경쟁의 자기조직화</span></li>
+            <li class="pol-item"><span class="pol-name">국가</span> — <span class="pol-subject">국가(조율자)</span>가 <span class="pol-method">개발자 안전 입증 → 국가 검증·허가·사후 감시</span></li>
+            <li class="pol-item"><span class="pol-name">세계</span> — <span class="pol-subject">국가·도시·전문가·시민</span>이 <span class="pol-method">개발·보유 주체 안전 입증 → 국제 공동 검증·감시</span></li>
+          </ul>
           <div class="pol-principle">정체성이 세분화될수록 소수 대표로 담을 수 없다 — 다양한 입장을 저비용으로 모으고 종합해 인간의 최종 판단으로 올리는 중간 절차가 필요하다.</div>
         </div>
       </div>
