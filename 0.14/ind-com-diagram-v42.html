@@ -129,6 +129,17 @@ html, body {
   flex: 1;
   min-height: 0;
 }
+/* 문서 서문: 디지털 전환 (전폭, 파트1 위) */
+.intro-lead {
+  flex: 0 0 auto;
+  border-left: 4px solid var(--navy);
+  padding-left: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
 /* 디지털 전환 설명 (좌측 컬럼 상단 리드) */
 .band0-lead {
   border-left: 4px solid var(--navy);
@@ -923,6 +934,12 @@ html, body {
 
   <div class="diagram">
 
+    <!-- 문서 서문: 디지털 전환 -->
+    <div class="intro-lead">
+      <span class="band0-lead-title">디지털 전환</span>
+      <span class="band0-lead-text">AI·플랫폼·데이터 기술이 생산·유통·소비·관계 전반을 재편 — <b>소규모·고숙련 기여로 고유 역량 기반의 사회적·독립적 가치 창출</b></span>
+    </div>
+
     <!-- ① 디지털 시대의 개인 -->
     <div class="band0-wrap">
       <div class="sec-header">
@@ -932,12 +949,8 @@ html, body {
       <div class="band0">
         <!-- 좌우 2분할 -->
         <div class="band0-split">
-          <!-- 좌: 디지털 전환 설명 + 1.1 시대별 개인 -->
+          <!-- 좌: 1.1 시대별 개인 -->
           <div class="band0-col">
-            <div class="band0-lead">
-              <span class="band0-lead-title">디지털 전환</span>
-              <span class="band0-lead-text">AI·플랫폼·데이터 기술이 생산·유통·소비·관계 전반을 재편 — <b>소규모·고숙련 기여로 고유 역량 기반의 사회적·독립적 가치 창출</b></span>
-            </div>
             <div class="band0-subhead">1.1 시대별 개인</div>
             <div class="band0-cards">
               <div class="era-card era-agri">
