@@ -162,7 +162,7 @@ html, body {
   border: 1.5px solid #c0c7d4;
   border-top: 3px solid #8a8f9c;
   border-radius: 5px;
-  padding: 8px 10px 4px;
+  padding: 8px 10px 2px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -391,8 +391,13 @@ html, body {
   line-height: 1.45;
 }
 .tc-text b { color: var(--navy); font-weight: 700; }
-.tc-name + .tc-text {
-  margin-bottom: 2px;
+/* 첫 문단은 2줄 높이로 고정해 카드마다 둘째 문단 시작점을 정렬.
+   두 문단 사이 여백 한 줄은 margin-top으로 부여한다. */
+.tc-first {
+  min-height: calc(1.45em * 2);
+}
+.tc-second {
+  margin-top: 1.1em;
 }
 
 /* ══════════════════════════════════════
@@ -440,18 +445,24 @@ html, body {
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   list-style: none;
 }
+.pol-name {
+  font-weight: 800;
+  color: var(--navy);
+}
 .pol-item {
-  font-size: 12.5px;
-  line-height: 1.35;
+  font-size: 13px;
+  line-height: 1.5;
   color: #333;
   border-bottom: 1px solid #edf0f4;
-  padding-bottom: 2px;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
   position: relative;
-  padding-left: 10px;
+  padding-left: 12px;
 }
+.pol-item:last-child { border-bottom: none; }
 .pol-item::before {
   content: '•';
   position: absolute;
@@ -468,11 +479,6 @@ html, body {
   border-top: 1.5px solid var(--grid-line);
   margin-top: 4px;
   padding-top: 4px;
-}
-.pol-name {
-  font-size: 12.5px;
-  font-weight: 800;
-  color: var(--navy);
 }
 .pol-subject {
   font-weight: 700;
@@ -753,7 +759,7 @@ html, body {
 .cc-section {
   min-height: 0;
   overflow: hidden;
-  padding: 5px 7px 2px;
+  padding: 5px 7px 1px;
   border-bottom: 1px solid #dce1e8;
 }
 .cc-label {
@@ -784,7 +790,7 @@ html, body {
   overflow: hidden;
   background: #eef2f6;
   border-top: 3px solid var(--navy);
-  padding: 6px 7px 5px;
+  padding: 6px 7px 2px;
 }
 .cc-gov-title {
   display: inline-block;
@@ -969,23 +975,23 @@ html, body {
           <div class="band2-cards">
             <div class="tier-card t-leader">
               <div class="tc-name">리더</div>
-              <div class="tc-text">정체성 발견 → <b>자기 영역 창조</b></div>
-              <div class="tc-text">새 카테고리·시장 창출로 경제 지형 자체 변화</div>
+              <div class="tc-text tc-first">정체성 발견<br>→ <b>자기 영역 창조</b></div>
+              <div class="tc-text tc-second">새 카테고리·시장 창출로 경제 지형 자체 변화</div>
             </div>
             <div class="tier-card t-pro">
               <div class="tc-name">프로</div>
-              <div class="tc-text">정체성을 전문성으로 발휘</div>
-              <div class="tc-text"><b>대체 불가능한 전문 영역</b>에서 경쟁력·안정적 소득 확보</div>
+              <div class="tc-text tc-first">정체성을 전문성으로 발휘</div>
+              <div class="tc-text tc-second"><b>대체 불가능한 전문 영역</b>에서 경쟁력·안정적 소득 확보</div>
             </div>
             <div class="tier-card t-amateur">
               <div class="tc-name">아마추어</div>
-              <div class="tc-text">정체성 발견, 전문성·경제적 가치로 전환 중</div>
-              <div class="tc-text"><b>취미·부업</b> 수준에서 기여 축적</div>
+              <div class="tc-text tc-first">정체성 발견, 전문성·경제적 가치로 전환 중</div>
+              <div class="tc-text tc-second"><b>취미·부업</b> 수준에서 기여 축적</div>
             </div>
             <div class="tier-card t-marginal">
               <div class="tc-name">소외계층</div>
-              <div class="tc-text">정체성 발견 기회 부족 또는 DX로 기존 경로 상실</div>
-              <div class="tc-text"><b>새 경로 탐색 중</b>, 사회 보장 필요</div>
+              <div class="tc-text tc-first">정체성 발견 기회 부족 또는 DX로 기존 경로 상실</div>
+              <div class="tc-text tc-second"><b>새 경로 탐색 중</b>, 사회 보장 필요</div>
             </div>
           </div>
         </div>
@@ -997,16 +1003,13 @@ html, body {
           <span class="sec-title">정치질서</span>
         </div>
         <div class="pol-body">
-          <div class="pol-intro">가정~세계 6공동체의 결정주체·결정방식</div>
+          <div class="pol-intro">6공동체를 관통하는 정치질서의 원칙</div>
           <ul class="pol-list">
-            <li class="pol-item"><span class="pol-name">가정</span> — <span class="pol-subject">가정 구성원(부모·본인)</span>이 <span class="pol-method">정체성 관찰·기록 기반 자율 판단</span></li>
-            <li class="pol-item"><span class="pol-name">이웃</span> — <span class="pol-subject">참여 커뮤니티 자율</span>로 <span class="pol-method">자발적 참여·탈퇴(강제 배정 없음)</span></li>
-            <li class="pol-item"><span class="pol-name">마을</span> — <span class="pol-subject">마을 주민 + 최소 공공 보충</span>이 <span class="pol-method">참여형 의사결정 + 공공 안전망</span></li>
-            <li class="pol-item"><span class="pol-name">도시</span> — <span class="pol-subject">도시 자율 거버니티</span>가 <span class="pol-method">도시 단위 실험·경쟁의 자기조직화</span></li>
-            <li class="pol-item"><span class="pol-name">국가</span> — <span class="pol-subject">국가(조율자)</span>가 <span class="pol-method">개발자 안전 입증 → 국가 검증·허가·사후 감시</span></li>
-            <li class="pol-item"><span class="pol-name">세계</span> — <span class="pol-subject">국가·도시·전문가·시민</span>이 <span class="pol-method">개발·보유 주체 안전 입증 → 국제 공동 검증·감시</span></li>
+            <li class="pol-item"><span class="pol-name">단위별 자율</span> — 가정·이웃·마을·도시·국가·세계가 각자 자기 일을 스스로 결정한다(거버니티). 위가 아래를 대신 결정하지 않는다.</li>
+            <li class="pol-item"><span class="pol-name">참여형 의사결정</span> — 결정은 그 결정에 영향을 받는 사람들이 함께 만든다. 대표에게 통째로 맡기지 않는다.</li>
+            <li class="pol-item"><span class="pol-name">안전 입증 책임</span> — 위험을 만드는 쪽(개발자·보유자)이 안전을 먼저 증명하고, 공동체는 이를 검증·감시한다.</li>
           </ul>
-          <div class="pol-principle">정체성이 세분화될수록 소수 대표로 담을 수 없다 — 다양한 입장을 저비용으로 모으고 종합해 인간의 최종 판단으로 올리는 중간 절차가 필요하다.</div>
+          <div class="pol-principle">사람들이 저마다 달라질수록 몇몇 대표가 모두를 대변하기 어렵다. 다양한 목소리를 손쉽게 모아 정리한 뒤, 최종 결정은 사람이 내리는 구조가 필요하다.</div>
         </div>
       </div>
 
