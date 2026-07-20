@@ -115,7 +115,7 @@ html, body {
    ① 디지털 전환의 역사적 위치 — band0 (신규)
 ══════════════════════════════════════ */
 .band0-wrap {
-  flex: 0 0 190px;
+  flex: 0 0 auto;
   min-height: 0;
   display: flex;
   flex-direction: column;
@@ -123,37 +123,55 @@ html, body {
 .band0 {
   padding: 4px 8px;
   display: flex;
-  gap: 12px;
-  align-items: stretch;
+  flex-direction: column;
+  gap: 10px;
   flex: 1;
   min-height: 0;
 }
-/* 좌측 설명 */
-.band0-prose {
-  flex: 0 0 24%;
+/* 가로 전폭 DX 설명 */
+.band0-lead {
   border-left: 4px solid var(--navy);
-  padding-left: 8px;
+  padding-left: 10px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 3px;
+  align-items: baseline;
+  gap: 8px;
 }
-.band0-prose-title {
+.band0-lead-title {
   font-size: 14px;
   font-weight: 700;
   color: var(--navy);
-  margin-bottom: 1px;
+  flex-shrink: 0;
   line-height: 1.4;
 }
-.band0-prose-text {
+.band0-lead-text {
   font-size: 14px;
   font-weight: 500;
   color: #333;
   line-height: 1.45;
 }
+.band0-lead-text b { color: var(--navy); font-weight: 700; }
+/* 좌우 2분할 */
+.band0-split {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+.band0-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.band0-subhead {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  border-bottom: 1.5px solid var(--grid-line);
+  padding-bottom: 3px;
+}
 /* 3열 시대 카드 */
 .band0-cards {
-  flex: 1;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: start;
@@ -163,7 +181,7 @@ html, body {
   border: 1.5px solid #c0c7d4;
   border-top: 3px solid #8a8f9c;
   border-radius: 5px;
-  padding: 8px 10px 15px;
+  padding: 8px 10px 12px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -208,6 +226,34 @@ html, body {
   line-height: 1.28;
 }
 .ec-row b { color: var(--navy); font-weight: 700; }
+
+/* 1.2 생애주기별 개인 */
+.life-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.life-row {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  column-gap: 8px;
+  align-items: start;
+  border-left: 3px solid #b8c2cf;
+  padding: 2px 0 2px 8px;
+}
+.life-stage {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.life-desc {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.35;
+}
+.life-desc b { color: #3f7278; font-weight: 800; }
 
 /* ══════════════════════════════════════
    ② 개인의 변화 — band1
@@ -868,41 +914,57 @@ html, body {
 
   <div class="diagram">
 
-    <!-- ① 디지털 전환의 역사적 위치 (신규) -->
+    <!-- ① 디지털 시대의 개인 -->
     <div class="band0-wrap">
       <div class="sec-header">
         <span class="sec-num">1</span>
         <span class="sec-title">디지털 시대의 개인 — 표준화된 노동자에서 정체성 기반 창조자로</span>
       </div>
       <div class="band0">
-        <div class="band0-prose">
-          <div class="band0-prose-title">디지털 전환 (DX)</div>
-          <div class="band0-prose-text">AI·플랫폼·데이터 기술이 생산·유통·소비·관계 전반을 재편 — <b>소규모·고숙련 기여로 독립적 가치 창출</b>이 가능해짐</div>
+        <!-- 가로 전폭: DX 설명 -->
+        <div class="band0-lead">
+          <span class="band0-lead-title">디지털 전환 (DX)</span>
+          <span class="band0-lead-text">AI·플랫폼·데이터 기술이 생산·유통·소비·관계 전반을 재편 — <b>소규모·고숙련 기여로 독립적 가치 창출</b>이 가능해짐</span>
         </div>
-        <div class="band0-cards">
-          <!-- 농업시대 -->
-          <div class="era-card era-agri">
-            <div class="ec-name">농업시대 — 순응하는 신민(臣民)</div>
-            <span class="ec-sub">생산수단</span>
-            <div class="ec-row"><b>땅</b> — 대를 잇고 땅을 지키는 것이 삶의 목표</div>
-            <span class="ec-sub">요구 인재상</span>
-            <div class="ec-row">신분 질서에 복속하고 충·효·예를 내면화</div>
+        <!-- 좌우 2분할 -->
+        <div class="band0-split">
+          <!-- 좌: 1.1 시대별 개인 -->
+          <div class="band0-col">
+            <div class="band0-subhead">1.1 시대별 개인</div>
+            <div class="band0-cards">
+              <div class="era-card era-agri">
+                <div class="ec-name">농업시대 — 순응하는 신민(臣民)</div>
+                <span class="ec-sub">생산수단</span>
+                <div class="ec-row"><b>땅</b> — 대를 잇고 땅을 지키는 것이 삶의 목표</div>
+                <span class="ec-sub">인재상</span>
+                <div class="ec-row">신분 질서에 복속하고 충·효·예를 내면화</div>
+              </div>
+              <div class="era-card era-indus">
+                <div class="ec-name">산업시대 — 표준화된 노동자</div>
+                <span class="ec-sub">생산수단</span>
+                <div class="ec-row"><b>자본·조직</b> — 표준 교육을 받고 좋은 일자리를 얻는 것이 목표</div>
+                <span class="ec-sub">인재상</span>
+                <div class="ec-row">학교·공장의 규율로 복종·정시성·반복 수행을 체화</div>
+              </div>
+              <div class="era-card era-digit">
+                <div class="ec-name">디지털시대 — 고유한 창조자</div>
+                <span class="ec-sub">생산수단</span>
+                <div class="ec-row"><b>정체성</b> — 저마다 다른 정체성을 발휘하는 것이 목표</div>
+                <span class="ec-sub">인재상</span>
+                <div class="ec-row">대체 불가능한 전문성·정체성을 자산화해 자기 브랜드를 구축</div>
+              </div>
+            </div>
           </div>
-          <!-- 산업시대 -->
-          <div class="era-card era-indus">
-            <div class="ec-name">산업시대 — 표준화된 노동자</div>
-            <span class="ec-sub">생산수단</span>
-            <div class="ec-row"><b>자본·조직</b> — 표준 교육을 받고 좋은 일자리를 얻는 것이 목표</div>
-            <span class="ec-sub">요구 인재상</span>
-            <div class="ec-row">학교·공장의 규율로 복종·정시성·반복 수행을 체화</div>
-          </div>
-          <!-- 디지털시대 -->
-          <div class="era-card era-digit">
-            <div class="ec-name">디지털시대 — 고유한 창조자</div>
-            <span class="ec-sub">생산수단</span>
-            <div class="ec-row"><b>정체성</b> — 저마다 다른 정체성을 발휘하는 것이 목표</div>
-            <span class="ec-sub">요구 인재상</span>
-            <div class="ec-row">대체 불가능한 전문성·정체성을 자산화해 자기 브랜드를 구축</div>
+          <!-- 우: 1.2 생애주기별 개인 -->
+          <div class="band0-col band0-col-life">
+            <div class="band0-subhead">1.2 디지털 시대 생애주기별 개인의 모습</div>
+            <div class="life-list">
+              <div class="life-row"><span class="life-stage">영유아기</span><span class="life-desc"><b>정체성 관찰</b> — 스마트홈·돌봄 환경이 아이의 반응·선호·기질을 일상에서 기록하고 부모와 공유</span></div>
+              <div class="life-row"><span class="life-stage">아동기</span><span class="life-desc"><b>정체성 테스트·발견</b> — 다양한 놀이·학습·활동을 실험하며 강점과 흥미의 실마리를 찾아감</span></div>
+              <div class="life-row"><span class="life-stage">청소년기</span><span class="life-desc"><b>정체성 훈련</b> — 지역 활동·현장 경험·프로젝트로 발견한 정체성을 실제 역량으로 단련</span></div>
+              <div class="life-row"><span class="life-stage">성인기</span><span class="life-desc"><b>정체성 발현</b> — 고유한 전문성으로 성과·소득을 실현하고 사회적 역할과 관계를 확장</span></div>
+              <div class="life-row"><span class="life-stage">노년기</span><span class="life-desc"><b>정체성 기여</b> — 축적한 경험·지혜를 다음 세대와 공동체에 전하며 지속적 기여로 전환</span></div>
+            </div>
           </div>
         </div>
       </div>
