@@ -17,6 +17,8 @@
   --nation:  #6d85ac;
   --world:   #867cae;
   --navy:    #1a2d5a;
+  --teal:    #2f6f75;
+  --teal-bg: #eef4f4;
   --bg-home:    #fdf9f4;
   --bg-neighbor:#fbfaf3;
   --bg-village: #f5f9f4;
@@ -179,7 +181,7 @@ html, body {
 }
 .era-card {
   border: 1.5px solid #c0c7d4;
-  border-top: 3px solid #8a8f9c;
+  border-top: 3px solid var(--navy);
   border-radius: 5px;
   padding: 8px 10px 12px;
   display: flex;
@@ -188,9 +190,9 @@ html, body {
   gap: 2px;
   background: #f8f8fa;
 }
-.era-card.era-agri  { border-top-color: #8a8f9c; background: #f8f8fa; }
-.era-card.era-indus { border-top-color: #8a8f9c; background: #f8f8fa; }
-.era-card.era-digit { border-top-color: #8a8f9c; background: #f8f8fa; }
+.era-card.era-agri  { border-top-color: #7a86a3; background: #f8f9fb; }
+.era-card.era-indus { border-top-color: #42558a; background: #f8f9fb; }
+.era-card.era-digit { border-top-color: #1a2d5a; background: #f8f9fb; }
 
 .ec-name {
   font-size: 14px;
@@ -215,9 +217,9 @@ html, body {
   line-height: 1.25;
   margin-bottom: 0px;
 }
-.era-card.era-agri  .ec-sub { background: #8a8f9c; }
-.era-card.era-indus .ec-sub { background: #8a8f9c; }
-.era-card.era-digit .ec-sub { background: #8a8f9c; }
+.era-card.era-agri  .ec-sub { background: #7a86a3; }
+.era-card.era-indus .ec-sub { background: #42558a; }
+.era-card.era-digit .ec-sub { background: #1a2d5a; }
 
 .ec-row {
   font-size: 14px;
@@ -255,7 +257,7 @@ html, body {
   color: #333;
   line-height: 1.35;
 }
-.life-desc b { color: #3f7278; font-weight: 800; }
+.life-desc b { color: var(--teal); font-weight: 800; }
 
 /* ══════════════════════════════════════
    ② 개인의 변화 — band1
@@ -424,7 +426,7 @@ html, body {
   font-size: 14px;
   font-weight: 700;
   color: #fff;
-  background: #8a8f9c;
+  background: var(--navy);
   border-radius: 2px;
   padding: 1px 5px;
   display: inline-block;
@@ -540,7 +542,7 @@ html, body {
 }
 .pol-subject {
   font-weight: 700;
-  color: #3f7278;
+  color: var(--teal);
 }
 .pol-method {
   font-weight: 500;
@@ -829,14 +831,14 @@ html, body {
   margin-bottom: 2px;
   line-height: 1.2;
 }
-/* 네 번째 정보칸=갈등. 경고색은 약하게만 사용해 전체 무채색 체계를 유지한다. */
+/* 네 번째 정보칸=갈등. 포인트색(틸)을 절제해 사용, 전체 네이비 체계와 통일한다. */
 .community-card .cc-section:nth-child(4) {
-  background: #fff5f4;
-  border-left: 3px solid #c9827b;
+  background: var(--teal-bg);
+  border-left: 3px solid var(--teal);
   padding-left: 6px;
 }
 .community-card .cc-section:nth-child(4) .cc-label {
-  color: #a9544e;
+  color: var(--teal);
 }
 .cc-text {
   font-size: 14px;
@@ -872,7 +874,7 @@ html, body {
   color: #30343a;
   margin-top: 2px;
 }
-.cc-gov-row b { color: #3f7278; font-weight: 800; }
+.cc-gov-row b { color: var(--teal); font-weight: 800; }
 .community-card:nth-child(1) .cc-head { background:#5b6572; }
 .community-card:nth-child(2) .cc-head { background:#576778; }
 .community-card:nth-child(3) .cc-head { background:#526a76; }
