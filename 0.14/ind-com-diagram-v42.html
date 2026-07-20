@@ -153,9 +153,9 @@ html, body {
 /* 좌우 2분할 */
 .band0-split {
   display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  gap: 14px;
-  align-items: start;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 22px;
+  align-items: stretch;
 }
 .band0-col {
   display: flex;
@@ -172,9 +172,10 @@ html, body {
 }
 /* 3열 시대 카드 */
 .band0-cards {
+  flex: 1;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  align-items: start;
+  align-items: stretch;
   gap: 10px;
 }
 .era-card {
@@ -229,8 +230,10 @@ html, body {
 
 /* 1.2 생애주기별 개인 */
 .life-list {
+  flex: 1;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 5px;
 }
 .life-row {
@@ -942,16 +945,16 @@ html, body {
               <div class="era-card era-indus">
                 <div class="ec-name">산업시대 — 표준화된 노동자</div>
                 <span class="ec-sub">생산수단</span>
-                <div class="ec-row"><b>자본·조직</b> — 표준 교육을 받고 좋은 일자리를 얻는 것이 목표</div>
+                <div class="ec-row"><b>자본·조직</b> — 표준 교육 통한 좋은 일자리 획득이 목표</div>
                 <span class="ec-sub">인재상</span>
-                <div class="ec-row">학교·공장의 규율로 복종·정시성·반복 수행을 체화</div>
+                <div class="ec-row">학교·공장 등 규율에 복종, 정시성, 반복 수행 체화</div>
               </div>
               <div class="era-card era-digit">
                 <div class="ec-name">디지털시대 — 고유한 창조자</div>
                 <span class="ec-sub">생산수단</span>
-                <div class="ec-row"><b>정체성</b> — 저마다 다른 정체성을 발휘하는 것이 목표</div>
+                <div class="ec-row"><b>정체성</b> — 저마다 다른 정체성 발휘가 목표</div>
                 <span class="ec-sub">인재상</span>
-                <div class="ec-row">대체 불가능한 전문성·정체성을 자산화해 자기 브랜드를 구축</div>
+                <div class="ec-row">대체 불가한 전문성·정체성의 자산화, 자기 브랜드 구축</div>
               </div>
             </div>
           </div>
