@@ -170,11 +170,11 @@ html, body {
   border-bottom: 1.5px solid var(--grid-line);
   padding-bottom: 3px;
 }
-/* 3열 시대 카드 */
+/* 3열 시대 카드 (농업 좁게, 산업·디지털 넓게 — 줄바꿈 방지) */
 .band0-cards {
   flex: 1;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 0.82fr 1.09fr 1.09fr;
   align-items: stretch;
   gap: 10px;
 }
