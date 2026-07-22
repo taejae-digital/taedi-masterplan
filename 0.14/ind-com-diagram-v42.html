@@ -183,28 +183,27 @@ html, body {
   border-bottom: 1.5px solid var(--grid-line);
   padding-bottom: 3px;
 }
-/* 3열 시대 카드 (농업 좁게, 산업·디지털 넓게 — 줄바꿈 방지) */
+/* 3열 시대 카드 (농업 좁게, 산업 약간 좁게, 디지털 넓게 — 인재상 한 줄) */
 .band0-cards {
   flex: 1;
   display: grid;
-  grid-template-columns: 0.82fr 1.09fr 1.09fr;
+  grid-template-columns: 0.82fr 1.00fr 1.18fr;
   align-items: stretch;
   gap: 10px;
 }
 .era-card {
   border: 1.5px solid #cacaca;
-  border-top: 3px solid var(--navy);
   border-radius: 5px;
   padding: 8px 10px 12px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   gap: 2px;
-  background: #f8f8fa;
+  background: #fafafa;
 }
-.era-card.era-agri  { border-top-color: #9a9a9a; background: #fafafa; }
-.era-card.era-indus { border-top-color: #6a6a6a; background: #fafafa; }
-.era-card.era-digit { border-top-color: #2b2b2b; background: #fafafa; }
+.era-card.era-agri  { background: #fafafa; }
+.era-card.era-indus { background: #fafafa; }
+.era-card.era-digit { background: #ececec; border-color: #b0b0b0; }
 
 .ec-name {
   font-size: 14px;
@@ -227,10 +226,11 @@ html, body {
   display: inline-block;
   align-self: flex-start;
   line-height: 1.25;
+  margin-top: 2px;
   margin-bottom: 0px;
 }
-.era-card.era-agri  .ec-sub { background: #9a9a9a; }
-.era-card.era-indus .ec-sub { background: #6a6a6a; }
+.era-card.era-agri  .ec-sub { background: #2b2b2b; }
+.era-card.era-indus .ec-sub { background: #2b2b2b; }
 .era-card.era-digit .ec-sub { background: #2b2b2b; }
 
 .ec-row {
