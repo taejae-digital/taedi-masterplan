@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const MASTERPLAN_VERSION = 'v0.14.78';
+  const MASTERPLAN_VERSION = 'v0.14.79';
   window.DX_MASTERPLAN_VERSION = MASTERPLAN_VERSION;
 
   function applyVersion() {
