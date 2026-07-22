@@ -16,8 +16,8 @@
   --city:    #5e9a95;
   --nation:  #6d85ac;
   --world:   #867cae;
-  --navy:    #1a2d5a;
-  --teal:    #2f6f75;
+  --navy:    #2b2b2b;
+  --teal:    #4a4a4a;
   --teal-bg: #eef4f4;
   --bg-home:    #fdf9f4;
   --bg-neighbor:#fbfaf3;
@@ -192,7 +192,7 @@ html, body {
   gap: 10px;
 }
 .era-card {
-  border: 1.5px solid #c0c7d4;
+  border: 1.5px solid #cacaca;
   border-top: 3px solid var(--navy);
   border-radius: 5px;
   padding: 8px 10px 12px;
@@ -202,15 +202,15 @@ html, body {
   gap: 2px;
   background: #f8f8fa;
 }
-.era-card.era-agri  { border-top-color: #7a86a3; background: #f8f9fb; }
-.era-card.era-indus { border-top-color: #42558a; background: #f8f9fb; }
-.era-card.era-digit { border-top-color: #1a2d5a; background: #f8f9fb; }
+.era-card.era-agri  { border-top-color: #9a9a9a; background: #fafafa; }
+.era-card.era-indus { border-top-color: #6a6a6a; background: #fafafa; }
+.era-card.era-digit { border-top-color: #2b2b2b; background: #fafafa; }
 
 .ec-name {
   font-size: 14px;
   font-weight: 700;
   padding-bottom: 2px;
-  border-bottom: 1px solid #e0e5ee;
+  border-bottom: 1px solid #e0e0e0;
   margin-bottom: 1px;
   line-height: 1.2;
 }
@@ -229,9 +229,9 @@ html, body {
   line-height: 1.25;
   margin-bottom: 0px;
 }
-.era-card.era-agri  .ec-sub { background: #7a86a3; }
-.era-card.era-indus .ec-sub { background: #42558a; }
-.era-card.era-digit .ec-sub { background: #1a2d5a; }
+.era-card.era-agri  .ec-sub { background: #9a9a9a; }
+.era-card.era-indus .ec-sub { background: #6a6a6a; }
+.era-card.era-digit .ec-sub { background: #2b2b2b; }
 
 .ec-row {
   font-size: 14px;
@@ -254,7 +254,7 @@ html, body {
   grid-template-columns: 62px minmax(0, 1fr);
   column-gap: 8px;
   align-items: start;
-  border-left: 3px solid #b8c2cf;
+  border-left: 3px solid #c8c8c8;
   padding: 2px 0 2px 8px;
 }
 .life-stage {
@@ -415,22 +415,21 @@ html, body {
   gap: 10px;
 }
 .tier-card {
-  border: 1.5px solid #b0bac8;
-  border-top: 3px solid #888;
+  border: 1px solid #dcdcdc;
   border-radius: 5px;
   padding: 6px 8px 6px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   gap: 3px;
-  background: #fff;
+  background: #f5f5f5;
 }
 .tc-name {
   font-size: 14px;
   font-weight: 700;
   color: var(--navy);
   padding-bottom: 3px;
-  border-bottom: 1px solid #e0e5ee;
+  border-bottom: 1px solid #e0e0e0;
   margin-bottom: 2px;
 }
 
@@ -811,7 +810,7 @@ html, body {
   min-width: 0;
   min-height: 0;
   overflow: hidden;
-  border: 1.5px solid #b8c2cf;
+  border: 1.5px solid #c8c8c8;
   border-radius: 8px;
   background: #fff;
   display: grid;
@@ -829,12 +828,12 @@ html, body {
   text-align: left;
 }
 .cc-name { font-size: 16px; font-weight: 800; line-height: 1.2; }
-.cc-real { font-size: 14px; font-weight: 500; color: #cdd6e6; line-height: 1.2; margin-top: 0; }
+.cc-real { font-size: 14px; font-weight: 500; color: #d4d4d4; line-height: 1.2; margin-top: 0; }
 .cc-section {
   min-height: 0;
   overflow: hidden;
   padding: 4px 7px 5px;
-  border-bottom: 1px solid #dce1e8;
+  border-bottom: 1px solid #dcdcdc;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -865,7 +864,7 @@ html, body {
 .cc-gov {
   min-height: 0;
   overflow: hidden;
-  background: #eef2f6;
+  background: #f0f0f0;
   border-top: 3px solid var(--navy);
   padding: 6px 7px 15px;
 }
@@ -891,12 +890,12 @@ html, body {
   margin-top: 2px;
 }
 .cc-gov-row b { color: #1f2430; font-weight: 700; }
-.community-card:nth-child(1) .cc-head { background:#3d4f7a; }
-.community-card:nth-child(2) .cc-head { background:#374873; }
-.community-card:nth-child(3) .cc-head { background:#31416c; }
-.community-card:nth-child(4) .cc-head { background:#2b3a64; }
-.community-card:nth-child(5) .cc-head { background:#24335d; }
-.community-card:nth-child(6) .cc-head { background:#1a2d5a; }
+.community-card:nth-child(1) .cc-head { background:#6f6f6f; }
+.community-card:nth-child(2) .cc-head { background:#636363; }
+.community-card:nth-child(3) .cc-head { background:#575757; }
+.community-card:nth-child(4) .cc-head { background:#4b4b4b; }
+.community-card:nth-child(5) .cc-head { background:#3c3c3c; }
+.community-card:nth-child(6) .cc-head { background:#2b2b2b; }
 
 /* ── 하단 꼬릿말 ── */
 .footer {
@@ -1112,7 +1111,7 @@ html, body {
   <!-- 하단 꼬릿말 -->
   <div class="footer">
     <div class="footer-left">태재미래전략연구원 · 디지털 전환과 사회변혁팀</div>
-    <div class="footer-center">1 / 1</div>
+    <div class="footer-center"></div>
     <div class="footer-right" data-masterplan-version></div>
   </div>
 
